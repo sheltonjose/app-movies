@@ -4,7 +4,7 @@ export const FavoritesContext = createContext()
 FavoritesContext.displayName = "MyFavorites"
 
 export default function FavoritesProvider({ children }){
-    const [ favorite, setFavorite ] = useState([])
+    const [ favorite, setFavorite ] = useState([]) 
 
     return (
         <FavoritesContext.Provider value={{ favorite, setFavorite }}>
@@ -13,7 +13,7 @@ export default function FavoritesProvider({ children }){
     );
 }
 
-// Hook personalizado««'
+// Hook personalizado««' todo hook começa com "use"
 export function useFavoriteContext(){
     const { favorite, setFavorite } = useContext(FavoritesContext)
 
@@ -37,7 +37,7 @@ export function useFavoriteContext(){
 
     }
 
-    return {
+    return{
         favorite,
         addFavorite
     }
